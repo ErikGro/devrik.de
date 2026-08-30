@@ -1,0 +1,19 @@
+{
+  "name": "blog-devrik",
+  "version": "1.0.0",
+  "description": "Personal blog of Erik Großkopf - contents and code to compile md into static html",
+  "license": "ISC",
+  "author": "Erik Großkopf",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "start": "node --env-file=.env index.ts",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "26.4.0",
+    "typescript": "7.0.2",
+    "marked": "18.0.11",
+    "yaml": "2.9.0"
+  }
+}
